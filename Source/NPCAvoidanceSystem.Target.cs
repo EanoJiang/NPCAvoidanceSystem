@@ -8,7 +8,8 @@ public class NPCAvoidanceSystemTarget : TargetRules
 	public NPCAvoidanceSystemTarget(TargetInfo Target) : base(Target)
 	{
 		Type = TargetType.Game;
-		DefaultBuildSettings = BuildSettingsVersion.V6;
+		DefaultBuildSettings = BuildSettingsVersion.V8;
+		IncludeOrderVersion = EngineIncludeOrderVersion.Unreal5_9;
 
 		ExtraModuleNames.AddRange( new string[] { "NPCAvoidanceSystem" } );
 	}

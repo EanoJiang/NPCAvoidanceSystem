@@ -12,9 +12,9 @@ struct NPCAVOIDANCESYSTEM_API FHitStructure
 	
 	// 玩家撞击的方向
 	UPROPERTY(BlueprintReadWrite, Category="HitStructure")
-	EDirectionRelative PlayerHitDirection;
+	EDirectionRelative PlayerHitDirection = EDirectionRelative::Back;
 
 	// 受击时候的玩家速度
 	UPROPERTY(BlueprintReadWrite, Category="HitStructure")
-	float PlayerSpeedAtImpact;
+	float PlayerSpeedAtImpact = 0.0f;
 };
